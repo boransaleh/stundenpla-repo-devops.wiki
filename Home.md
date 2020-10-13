@@ -27,7 +27,6 @@
 <li>
 <p>DevOps source-code:  <a href="https://github.com/boransaleh/devops-project.git" data-card-appearance="inline">https://github.com/boransaleh/devops-project.git</a> </p></li></ul></ac:rich-text-body></ac:structured-macro>
 <hr />
-<h1>Projektkonzept und Architektur</h1>
 <p /><ac:image ac:align="left" ac:layout="align-start" ac:original-height="970" ac:original-width="1682" ac:width="448"><ri:attachment ri:filename="Bild1.png" ri:version-at-save="1" /></ac:image>
 <p />
 <p><strong>Die Installationsanleitung:</strong></p>
